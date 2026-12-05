@@ -1,7 +1,7 @@
 {
   "name": "@solidexpert/ngx-print",
   "version": "22.2.1",
-  "description": "Plug n' Play Angular directive to print your stuff. Maintained by solidexpert-ltd. Upstream: https://github.com/ngx-print/ngx-print",
+  "description": "Plug-and-play Angular 22 directive for printing specific page sections with custom styles.",
   "author": "https://github.com/ngx-print/ngx-print/graphs/contributors",
   "repository": {
     "type": "git",
@@ -11,7 +11,7 @@
   "bugs": {
     "url": "https://github.com/solidexpert-ltd/ngx-print/issues"
   },
-  "homepage": "https://github.com/solidexpert-ltd/ngx-print#readme",
+  "homepage": "https://docs.solid.expert/library/ngx-print",
   "engines": {
     "node": "^22.22.3 || ^24.15.0 || >=26"
   },
